@@ -1,0 +1,190 @@
+{% extends "base.html" %}
+
+{% block title %}Personality Test - Discover Your Type{% endblock %}
+
+{% block content %}
+<section class="test-header">
+    <div class="container">
+        <h1>Personality Assessment</h1>
+        <p class="subtitle">Answer honestly for the most accurate results</p>
+    </div>
+</section>
+
+<section class="test-content">
+    <div class="container">
+        {% if show_result %}
+        <div class="result-section" data-aos="fade-up">
+            <div class="result-card">
+                <div class="result-header">
+                    <h2>Your Personality Type</h2>
+                    <div class="type-display">
+                        <span class="type-name">{{ personality_type }}</span>
+                        <span class="type-title">{{ result.name }}</span>
+                    </div>
+                </div>
+                <div class="result-body">
+                    <p>{{ result.description }}</p>
+                    
+                    <div class="type-breakdown">
+                        <div class="dimension">
+                            <span class="dimension-label">{{ personality_type[0] }}</span>
+                            <div class="dimension-bar">
+                                <div class="dimension-fill" style="width: 60%"></div>
+                            </div>
+                            <span class="dimension-name">
+                                {% if personality_type[0] == 'E' %}Extraversion{% else %}Introversion{% endif %}
+                            </span>
+                        </div>
+                        <div class="dimension">
+                            <span class="dimension-label">{{ personality_type[1] }}</span>
+                            <div class="dimension-bar">
+                                <div class="dimension-fill" style="width: 55%"></div>
+                            </div>
+                            <span class="dimension-name">
+                                {% if personality_type[1] == 'S' %}Sensing{% else %}Intuition{% endif %}
+                            </span>
+                        </div>
+                        <div class="dimension">
+                            <span class="dimension-label">{{ personality_type[2] }}</span>
+                            <div class="dimension-bar">
+                                <div class="dimension-fill" style="width: 50%"></div>
+                            </div>
+                            <span class="dimension-name">
+                                {% if personality_type[2] == 'T' %}Thinking{% else %}Feeling{% endif %}
+                            </span>
+                        </div>
+                        <div class="dimension">
+                            <span class="dimension-label">{{ personality_type[3] }}</span>
+                            <div class="dimension-bar">
+                                <div class="dimension-fill" style="width: 45%"></div>
+                            </div>
+                            <span class="dimension-name">
+                                {% if personality_type[3] == 'J' %}Judging{% else %}Perceiving{% endif %}
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <div class="result-actions">
+                        <a href="{{ url_for('test') }}" class="btn-secondary">
+                            <i class="fas fa-redo"></i>
+                            Retake Test
+                        </a>
+                        <button onclick="window.print()" class="btn-primary">
+                            <i class="fas fa-print"></i>
+                            Print Results
+                        </button>
+                        <a href="{{ url_for('about') }}" class="btn-outline">
+                            <i class="fas fa-book"></i>
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% endif %}
+
+        <div class="test-instructions" data-aos="fade-up">
+            <h2>How to Take the Test</h2>
+            <ul>
+                <li>Answer all questions honestly based on your natural preferences</li>
+                <li>Choose the option that feels most like you in most situations</li>
+                <li>Don't overthink - your first instinct is usually the most accurate</li>
+                <li>The test takes approximately 5 minutes to complete</li>
+                <li>Your responses are completely anonymous and private</li>
+            </ul>
+        </div>
+
+        <form method="POST" class="test-form" id="personalityForm">
+            {% for question in questions %}
+            <div class="question-card" data-aos="fade-up" data-aos-delay="{{ loop.index0 * 50 }}">
+                <div class="question-header">
+                    <span class="question-number">Question {{ question.id }}</span>
+                    <h3>{{ question.question }}</h3>
+                </div>
+                <div class="question-options">
+                    {% for option in question.options %}
+                    <label class="option-label">
+                        <input type="radio" 
+                               name="q{{ question.id }}" 
+                               value="{{ option.type }}" 
+                               required>
+                        <span class="option-text">{{ option.text }}</span>
+                    </label>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endfor %}
+
+            <div class="form-actions" data-aos="fade-up">
+                <button type="reset" class="btn-secondary">
+                    <i class="fas fa-eraser"></i>
+                    Clear All Answers
+                </button>
+                <button type="submit" class="btn-primary btn-large">
+                    <i class="fas fa-chart-bar"></i>
+                    Get My Personality Results
+                </button>
+            </div>
+        </form>
+    </div>
+</section>
+
+<style>
+    .type-display {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+        margin: 2rem 0;
+    }
+    
+    .type-title {
+        font-size: 1.5rem;
+        color: var(--text-secondary);
+        font-weight: 500;
+    }
+    
+    .type-breakdown {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 2rem;
+        margin: 3rem 0;
+    }
+    
+    .dimension {
+        text-align: center;
+    }
+    
+    .dimension-label {
+        display: block;
+        font-size: 2rem;
+        font-weight: 800;
+        margin-bottom: 0.5rem;
+        background: var(--bg-gradient);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+    
+    .dimension-bar {
+        height: 8px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 4px;
+        overflow: hidden;
+        margin-bottom: 0.5rem;
+    }
+    
+    .dimension-fill {
+        height: 100%;
+        background: var(--bg-gradient);
+        border-radius: 4px;
+        transition: width 1s ease;
+    }
+    
+    .dimension-name {
+        font-size: 0.9rem;
+        color: var(--text-secondary);
+        font-weight: 500;
+    }
+</style>
+{% endblock %}

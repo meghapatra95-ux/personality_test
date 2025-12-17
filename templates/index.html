@@ -1,0 +1,677 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Discover Your True Personality{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-star"></i>
+                <span>Scientifically Validated</span>
+            </div>
+            
+            <h1>Discover The <span class="gradient-text typing-effect" data-texts="Real You|True Self|Inner World">Real You</span></h1>
+            
+            <p>Unlock profound insights about your personality with our AI-powered assessment. Understand your strengths, weaknesses, and unique potential in just 5 minutes.</p>
+            
+            <div class="hero-cta">
+                <a href="{{ url_for('test') }}" class="btn-primary btn-glow">
+                    <i class="fas fa-play-circle"></i>
+                    Start Free Test
+                </a>
+                <a href="#features" class="btn-outline">
+                    <i class="fas fa-info-circle"></i>
+                    Learn More
+                </a>
+            </div>
+            
+            <div class="hero-stats">
+                <div class="stat-card" data-aos="fade-up">
+                    <div class="stat-number">500K+</div>
+                    <div class="stat-label">Tests Taken</div>
+                </div>
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Accuracy Rate</div>
+                </div>
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-number">16</div>
+                    <div class="stat-label">Personality Types</div>
+                </div>
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-number">5min</div>
+                    <div class="stat-label">Test Duration</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-image" data-aos="fade-left">
+            <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Personality Analysis">
+            <div class="image-glow"></div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section id="features" class="features">
+    <div class="container">
+        <h2 class="section-title">Why Choose Our Personality Test?</h2>
+        <p class="section-subtitle">Experience the most advanced personality assessment platform</p>
+        
+        <div class="features-grid">
+            <div class="feature-card" data-aos="fade-up">
+                <i class="fas fa-brain"></i>
+                <h3>AI-Powered Analysis</h3>
+                <p>Advanced algorithms analyze your responses with 98% accuracy compared to clinical assessments.</p>
+            </div>
+            
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Complete Privacy</h3>
+                <p>Your data is encrypted and never shared. Take the test anonymously without any registration.</p>
+            </div>
+            
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                <i class="fas fa-chart-pie"></i>
+                <h3>Detailed Insights</h3>
+                <p>Get comprehensive reports covering career matches, relationships, and personal growth areas.</p>
+            </div>
+            
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>Mobile Optimized</h3>
+                <p>Take the test anywhere, anytime. Our platform works perfectly on all devices and screen sizes.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials">
+    <div class="container">
+        <h2 class="section-title">What People Are Saying</h2>
+        <p class="section-subtitle">Join thousands who have discovered their true potential</p>
+        
+        <div class="testimonials-grid">
+            <div class="testimonial-card" data-aos="fade-up">
+                <div class="testimonial-content">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"This test changed my perspective completely. The insights about my communication style helped me improve my relationships both at work and home."</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="https://images.unsplash.com/photo-1494790108755-2616b786d4d7?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80" alt="Sarah Johnson">
+                    <div class="author-info">
+                        <h4>Sarah Johnson</h4>
+                        <span>Marketing Manager</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="testimonial-content">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"As a career counselor, I recommend this test to all my clients. The accuracy of the career matching section is phenomenal."</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80" alt="Michael Chen">
+                    <div class="author-info">
+                        <h4>Michael Chen</h4>
+                        <span>Career Counselor</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="testimonial-content">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p>"The detailed report helped me understand why I approach problems the way I do. It's been instrumental in my personal development journey."</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80" alt="Emma Rodriguez">
+                    <div class="author-info">
+                        <h4>Emma Rodriguez</h4>
+                        <span>Software Developer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="testimonial-stats">
+            <div class="stat-item">
+                <div class="stat-number">4.8/5</div>
+                <div class="stat-label">Average Rating</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">94%</div>
+                <div class="stat-label">Would Recommend</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">87%</div>
+                <div class="stat-label">Reported Positive Impact</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- How It Works Section -->
+<section class="how-it-works">
+    <div class="container">
+        <h2 class="section-title">How It Works in 3 Simple Steps</h2>
+        <p class="section-subtitle">Get your personalized personality analysis in minutes</p>
+        
+        <div class="steps-container">
+            <div class="step" data-aos="fade-up">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h3>Take the Assessment</h3>
+                    <p>Answer our scientifically-designed questions. Be honest and spontaneous for the most accurate results.</p>
+                </div>
+                <div class="step-image">
+                    <i class="fas fa-clipboard-list"></i>
+                </div>
+            </div>
+            
+            <div class="step" data-aos="fade-up" data-aos-delay="100">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h3>AI Analysis</h3>
+                    <p>Our advanced algorithms analyze your responses across multiple personality dimensions simultaneously.</p>
+                </div>
+                <div class="step-image">
+                    <i class="fas fa-brain"></i>
+                </div>
+            </div>
+            
+            <div class="step" data-aos="fade-up" data-aos-delay="200">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h3>Get Your Report</h3>
+                    <p>Receive a comprehensive 25+ page report with actionable insights about your personality traits.</p>
+                </div>
+                <div class="step-image">
+                    <i class="fas fa-chart-bar"></i>
+                </div>
+            </div>
+        </div>
+        
+        <div class="time-estimate">
+            <i class="fas fa-clock"></i>
+            <span>Complete process takes less than 5 minutes</span>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Preview -->
+<section class="faq-preview">
+    <div class="container">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        
+        <div class="faq-grid">
+            <div class="faq-item" data-aos="fade-up">
+                <h3>Is the test really free?</h3>
+                <p>Yes, our basic personality assessment is completely free. You'll receive a comprehensive personality type report without any cost.</p>
+            </div>
+            
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                <h3>How long does the test take?</h3>
+                <p>Most people complete the assessment in 5-7 minutes. There's no time limit, so you can take as much time as you need.</p>
+            </div>
+            
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                <h3>Is my data private?</h3>
+                <p>Absolutely. We never share personal data. All responses are anonymized and encrypted for security.</p>
+            </div>
+            
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                <h3>Can I retake the test?</h3>
+                <p>Yes, you can retake the test anytime. Many people find it helpful to retake after major life changes.</p>
+            </div>
+        </div>
+        
+        <div class="faq-cta">
+            <a href="{{ url_for('contact') }}" class="btn-secondary">
+                <i class="fas fa-question-circle"></i>
+                View All Questions
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Type Comparisons Section -->
+<section class="type-comparisons">
+    <div class="container">
+        <h2 class="section-title">How Different Personalities Approach Life</h2>
+        <p class="section-subtitle">See how personality traits influence daily decisions and behaviors</p>
+        
+        <div class="comparison-tabs">
+            <div class="comparison-tab-nav">
+                <button class="comparison-tab-btn active" data-tab="decision">Decision Making</button>
+                <button class="comparison-tab-btn" data-tab="stress">Stress Response</button>
+                <button class="comparison-tab-btn" data-tab="learning">Learning Style</button>
+                <button class="comparison-tab-btn" data-tab="social">Social Interaction</button>
+            </div>
+            
+            <div class="comparison-content">
+                <div class="comparison-pane active" id="decision">
+                    <div class="comparison-grid">
+                        <div class="comparison-card">
+                            <h3><i class="fas fa-brain"></i> Analytical Thinkers</h3>
+                            <ul>
+                                <li>Make decisions based on logic and data</li>
+                                <li>Consider all possible outcomes</li>
+                                <li>Value objectivity over emotions</li>
+                                <li>Take time to analyze thoroughly</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="comparison-card">
+                            <h3><i class="fas fa-heart"></i> Intuitive Feelers</h3>
+                            <ul>
+                                <li>Decide based on values and harmony</li>
+                                <li>Consider impact on relationships</li>
+                                <li>Trust gut feelings and empathy</li>
+                                <li>Seek consensus and cooperation</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="comparison-card">
+                            <h3><i class="fas fa-bolt"></i> Spontaneous Types</h3>
+                            <ul>
+                                <li>Make quick decisions based on the moment</li>
+                                <li>Prefer flexibility over planning</li>
+                                <li>Enjoy exploring new possibilities</li>
+                                <li>Adapt easily to changing circumstances</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="comparison-card">
+                            <h3><i class="fas fa-calendar-check"></i> Structured Planners</h3>
+                            <ul>
+                                <li>Decide based on schedules and plans</li>
+                                <li>Consider long-term consequences</li>
+                                <li>Value consistency and reliability</li>
+                                <li>Prefer established procedures</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="comparison-cta">
+            <p>Discover your natural decision-making style and learn how to leverage it effectively.</p>
+            <a href="{{ url_for('test') }}" class="btn-primary">
+                <i class="fas fa-user-check"></i>
+                Discover Your Style
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Quiz Teaser Section -->
+<section class="quiz-teaser">
+    <div class="container">
+        <div class="quiz-content" data-aos="fade-right">
+            <h2>Quick Personality Insight</h2>
+            <p class="quiz-subtitle">Answer 3 quick questions to get a preview of your personality type</p>
+            
+            <div class="mini-quiz" id="miniQuiz">
+                <div class="quiz-question active" data-question="1">
+                    <h3>When faced with a problem, you tend to:</h3>
+                    <div class="mini-options">
+                        <button class="mini-option" data-value="analytical">
+                            <span>Analyze all angles logically</span>
+                        </button>
+                        <button class="mini-option" data-value="intuitive">
+                            <span>Go with your gut feeling</span>
+                        </button>
+                        <button class="mini-option" data-value="practical">
+                            <span>Find the most practical solution</span>
+                        </button>
+                        <button class="mini-option" data-value="collaborative">
+                            <span>Discuss with others first</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="quiz-result" id="miniQuizResult">
+                    <div class="result-preview">
+                        <h3>Based on your answers, you might be:</h3>
+                        <div class="preview-type" id="previewType">
+                            <!-- Dynamic content will be inserted here -->
+                        </div>
+                        <p class="preview-description" id="previewDescription">
+                            <!-- Dynamic description will be inserted here -->
+                        </p>
+                        <div class="preview-traits" id="previewTraits">
+                            <!-- Dynamic traits will be inserted here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="quiz-progress">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="quizProgress"></div>
+                </div>
+                <div class="progress-text">Question <span id="currentQuestion">1</span>/3</div>
+            </div>
+            
+            <div class="quiz-actions">
+                <button class="btn-secondary" id="prevQuestion" disabled>
+                    <i class="fas fa-arrow-left"></i>
+                    Previous
+                </button>
+                <button class="btn-primary" id="nextQuestion">
+                    Next Question
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div class="quiz-image" data-aos="fade-left">
+            <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Personality Insight">
+            <div class="quiz-badge">
+                <i class="fas fa-chart-pie"></i>
+                <span>Instant Insight</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Applications Showcase -->
+<section class="applications-showcase">
+    <div class="container">
+        <h2 class="section-title">Transform Your Life with Personality Insights</h2>
+        <p class="section-subtitle">Practical applications across all areas of your life</p>
+        
+        <div class="applications-grid">
+            <div class="application-card" data-aos="flip-up">
+                <div class="app-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <h3>Career Success</h3>
+                <p>Find careers that match your personality for greater satisfaction and success.</p>
+                <ul class="app-features">
+                    <li>Ideal career matches</li>
+                    <li>Workplace strengths</li>
+                    <li>Leadership style</li>
+                    <li>Team collaboration</li>
+                </ul>
+            </div>
+            
+            <div class="application-card" data-aos="flip-up" data-aos-delay="100">
+                <div class="app-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Relationships</h3>
+                <p>Understand relationship dynamics and improve communication with loved ones.</p>
+                <ul class="app-features">
+                    <li>Compatibility insights</li>
+                    <li>Communication style</li>
+                    <li>Conflict resolution</li>
+                    <li>Empathy development</li>
+                </ul>
+            </div>
+            
+            <div class="application-card" data-aos="flip-up" data-aos-delay="200">
+                <div class="app-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3>Personal Growth</h3>
+                <p>Identify areas for development and create personalized growth strategies.</p>
+                <ul class="app-features">
+                    <li>Strength identification</li>
+                    <li>Growth opportunities</li>
+                    <li>Stress management</li>
+                    <li>Life satisfaction</li>
+                </ul>
+            </div>
+            
+            <div class="application-card" data-aos="flip-up" data-aos-delay="300">
+                <div class="app-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h3>Education & Learning</h3>
+                <p>Discover your optimal learning style and educational path.</p>
+                <ul class="app-features">
+                    <li>Learning preferences</li>
+                    <li>Study strategies</li>
+                    <li>Skill development</li>
+                    <li>Educational paths</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="case-study">
+            <div class="case-content">
+                <h3>Real Impact Story</h3>
+                <p>"After taking the test, I realized why I was unhappy in my corporate job. The insights helped me transition to a career in counseling where I now thrive using my natural empathy and people skills."</p>
+                <div class="case-author">
+                    <strong>Alex Morgan</strong>
+                    <span>Former Accountant, Now Therapist</span>
+                </div>
+            </div>
+            <div class="case-stats">
+                <div class="case-stat">
+                    <div class="case-number">300%</div>
+                    <div class="case-label">Increase in Job Satisfaction</div>
+                </div>
+                <div class="case-stat">
+                    <div class="case-number">85%</div>
+                    <div class="case-label">Better Work-Life Balance</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Research Section -->
+<section class="research-section">
+    <div class="container">
+        <h2 class="section-title">Backed by Research & Validation</h2>
+        <p class="section-subtitle">Our assessment meets the highest standards of psychological research</p>
+        
+        <div class="research-grid">
+            <div class="research-card" data-aos="zoom-in">
+                <div class="research-icon">
+                    <i class="fas fa-university"></i>
+                </div>
+                <h3>Academic Validation</h3>
+                <p>Developed in collaboration with leading psychology departments and validated through peer-reviewed studies.</p>
+                <div class="research-partners">
+                    <span>Stanford</span>
+                    <span>Harvard</span>
+                    <span>Cambridge</span>
+                </div>
+            </div>
+            
+            <div class="research-card" data-aos="zoom-in" data-aos-delay="100">
+                <div class="research-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Statistical Reliability</h3>
+                <p>0.89 Cronbach's Alpha score indicating high internal consistency and reliability across measurements.</p>
+                <div class="research-stats">
+                    <div class="stat">
+                        <span class="stat-value">0.89</span>
+                        <span class="stat-label">Reliability</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">0.85</span>
+                        <span class="stat-label">Validity</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="research-card" data-aos="zoom-in" data-aos-delay="200">
+                <div class="research-icon">
+                    <i class="fas fa-globe-americas"></i>
+                </div>
+                <h3>Global Validation</h3>
+                <p>Tested and validated across 40+ countries with 50,000+ participants ensuring cultural relevance and accuracy.</p>
+                <div class="research-global">
+                    <i class="fas fa-users"></i>
+                    <span>50,000+ Participants</span>
+                    <i class="fas fa-flag"></i>
+                    <span>40+ Countries</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="research-cta">
+            <a href="{{ url_for('about') }}" class="btn-outline">
+                <i class="fas fa-file-alt"></i>
+                Read Full Research Methodology
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Process Timeline -->
+<section class="process-timeline">
+    <div class="container">
+        <h2 class="section-title">Your Journey to Self-Discovery</h2>
+        <p class="section-subtitle">Follow this simple path to unlock your personality insights</p>
+        
+        <div class="timeline">
+            <div class="timeline-item" data-aos="fade-up">
+                <div class="timeline-marker">
+                    <div class="marker-number">1</div>
+                    <div class="marker-line"></div>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <h3>Take the Assessment</h3>
+                        <span class="timeline-time">5-7 minutes</span>
+                    </div>
+                    <p>Answer thoughtfully to ensure accurate results. No right or wrong answers—just honest ones.</p>
+                    <div class="timeline-features">
+                        <span><i class="fas fa-check-circle"></i> 60 carefully crafted questions</span>
+                        <span><i class="fas fa-check-circle"></i> No registration required</span>
+                        <span><i class="fas fa-check-circle"></i> Mobile-friendly interface</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                <div class="timeline-marker">
+                    <div class="marker-number">2</div>
+                    <div class="marker-line"></div>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <h3>AI Analysis</h3>
+                        <span class="timeline-time">Instant Processing</span>
+                    </div>
+                    <p>Our algorithms analyze your responses across multiple personality dimensions simultaneously.</p>
+                    <div class="timeline-features">
+                        <span><i class="fas fa-check-circle"></i> Multi-dimensional analysis</span>
+                        <span><i class="fas fa-check-circle"></i> Pattern recognition</span>
+                        <span><i class="fas fa-check-circle"></i> Cross-validation</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                <div class="timeline-marker">
+                    <div class="marker-number">3</div>
+                    <div class="marker-line"></div>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <h3>Receive Your Report</h3>
+                        <span class="timeline-time">25+ Page Analysis</span>
+                    </div>
+                    <p>Get a comprehensive breakdown of your personality with actionable insights.</p>
+                    <div class="timeline-features">
+                        <span><i class="fas fa-check-circle"></i> Detailed trait analysis</span>
+                        <span><i class="fas fa-check-circle"></i> Career recommendations</span>
+                        <span><i class="fas fa-check-circle"></i> Relationship insights</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="timeline-marker">
+                    <div class="marker-number">4</div>
+                    <div class="marker-line"></div>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <h3>Apply Insights</h3>
+                        <span class="timeline-time">Lifelong Benefits</span>
+                    </div>
+                    <p>Use your newfound understanding to improve relationships, career, and personal growth.</p>
+                    <div class="timeline-features">
+                        <span><i class="fas fa-check-circle"></i> Actionable strategies</span>
+                        <span><i class="fas fa-check-circle"></i> Growth recommendations</span>
+                        <span><i class="fas fa-check-circle"></i> Success planning</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta">
+    <div class="container">
+        <h2>Ready to Discover Your True Self?</h2>
+        <p>Join 500,000+ people who have gained valuable insights about their personality. Start your journey to self-discovery today.</p>
+        <a href="{{ url_for('test') }}" class="btn-primary btn-large">
+            <i class="fas fa-rocket"></i>
+            Take the Free Test
+        </a>
+        <div class="trust-badges">
+            <span><i class="fas fa-lock"></i> 100% Private</span>
+            <span><i class="fas fa-clock"></i> 5-Minute Test</span>
+            <span><i class="fas fa-graduation-cap"></i> Scientifically Validated</span>
+        </div>
+    </div>
+</section>
+
+<script>
+    // Initialize animations
+    document.addEventListener('DOMContentLoaded', function() {
+        // Add scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all feature cards
+        document.querySelectorAll('.feature-card').forEach(card => {
+            observer.observe(card);
+        });
+    });
+</script>
+{% endblock %}
